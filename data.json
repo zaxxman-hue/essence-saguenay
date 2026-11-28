@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "28/11/2026 21:06",
-  "derniere_verification": "28/11/2026 21:06:47",
-  "fichier_source": "stations-20261128210500.xlsx",
+  "mise_a_jour": "28/11/2026 21:26",
+  "derniere_verification": "28/11/2026 21:26:51",
+  "fichier_source": "stations-20261128212500.xlsx",
   "total": 77,
   "stations": [
     {
@@ -533,14 +533,6 @@
       "lon": -70.881141
     },
     {
-      "banniere": "Irving",
-      "adresse": "1542 rue Bagot, Saguenay",
-      "ville": "LaBaie",
-      "prix": 139.2,
-      "lat": 48.337232,
-      "lon": -70.888533
-    },
-    {
       "banniere": "Shell",
       "adresse": "60 rue Dumas, Petit-Saguenay",
       "ville": "Saguenay",
@@ -563,6 +555,14 @@
       "prix": 139.9,
       "lat": 48.336456,
       "lon": -70.889349
+    },
+    {
+      "banniere": "Irving",
+      "adresse": "1542 rue Bagot, Saguenay",
+      "ville": "LaBaie",
+      "prix": 139.9,
+      "lat": 48.337232,
+      "lon": -70.888533
     },
     {
       "banniere": "Petro-Canada",
