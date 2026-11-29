@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "29/11/2026 07:51",
-  "derniere_verification": "29/11/2026 07:51:18",
-  "fichier_source": "stations-20261129075000.xlsx",
+  "mise_a_jour": "29/11/2026 09:44",
+  "derniere_verification": "29/11/2026 09:44:33",
+  "fichier_source": "stations-20261129094000.xlsx",
   "total": 77,
   "stations": [
     {
@@ -565,6 +565,14 @@
       "lon": -71.088774
     },
     {
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 141.9,
+      "lat": 48.317822,
+      "lon": -70.861146
+    },
+    {
       "banniere": "Crevier",
       "adresse": "5251 ch. du Quai, Saguenay",
       "ville": "Jonquiere",
@@ -587,14 +595,6 @@
       "prix": 145.4,
       "lat": 48.458548,
       "lon": -71.260593
-    },
-    {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 147.9,
-      "lat": 48.317822,
-      "lon": -70.861146
     },
     {
       "banniere": "Shell",
