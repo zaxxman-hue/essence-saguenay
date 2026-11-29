@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "29/11/2026 15:17",
-  "derniere_verification": "29/11/2026 15:17:56",
-  "fichier_source": "stations-20261129151500.xlsx",
+  "mise_a_jour": "29/11/2026 16:35",
+  "derniere_verification": "29/11/2026 16:35:42",
+  "fichier_source": "stations-20261129163500.xlsx",
   "total": 77,
   "stations": [
     {
@@ -13,12 +13,12 @@
       "lon": -71.052572
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "3667 rue Panet, Saguenay",
+      "banniere": "Pétro-T",
+      "adresse": "2320 rue Dubose, Saguenay",
       "ville": "Jonquiere",
-      "prix": 135.8,
-      "lat": 48.402262,
-      "lon": -71.23757
+      "prix": 135.9,
+      "lat": 48.400574,
+      "lon": -71.145998
     },
     {
       "banniere": "Harnois",
@@ -29,12 +29,12 @@
       "lon": -71.233782
     },
     {
-      "banniere": "Pétro-T",
-      "adresse": "2320 rue Dubose, Saguenay",
+      "banniere": "Esso",
+      "adresse": "3820 boul. Harvey, Saguenay",
       "ville": "Jonquiere",
       "prix": 135.9,
-      "lat": 48.400574,
-      "lon": -71.145998
+      "lat": 48.413826,
+      "lon": -71.246977
     },
     {
       "banniere": "Esso",
@@ -61,12 +61,12 @@
       "lon": -71.051965
     },
     {
-      "banniere": "Esso",
-      "adresse": "3820 boul. Harvey, Saguenay",
+      "banniere": "Irving",
+      "adresse": "2600 rue Saint-Hubert, Saguenay",
       "ville": "Jonquiere",
       "prix": 135.9,
-      "lat": 48.413826,
-      "lon": -71.246977
+      "lat": 48.40314,
+      "lon": -71.250599
     },
     {
       "banniere": "Irving",
@@ -118,19 +118,19 @@
     },
     {
       "banniere": "Petro-Canada",
+      "adresse": "3667 rue Panet, Saguenay",
+      "ville": "Jonquiere",
+      "prix": 135.9,
+      "lat": 48.402262,
+      "lon": -71.23757
+    },
+    {
+      "banniere": "Petro-Canada",
       "adresse": "3997 boul. Harvey, Saguenay",
       "ville": "Saguenay",
       "prix": 135.9,
       "lat": 48.414704,
       "lon": -71.259124
-    },
-    {
-      "banniere": "Irving",
-      "adresse": "2600 rue Saint-Hubert, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 135.9,
-      "lat": 48.40314,
-      "lon": -71.250599
     },
     {
       "banniere": "Esso",
