@@ -1,14 +1,14 @@
 {
-  "mise_a_jour": "01/12/2026 11:22",
-  "derniere_verification": "01/12/2026 11:22:52",
-  "fichier_source": "stations-20261201112000.xlsx",
+  "mise_a_jour": "01/12/2026 11:58",
+  "derniere_verification": "01/12/2026 11:58:42",
+  "fichier_source": "stations-20261201115500.xlsx",
   "total": 77,
   "stations": [
     {
       "banniere": "Mobil",
       "adresse": "1101 boul. Talbot, Saguenay",
       "ville": "Chicoutimi",
-      "prix": 134.7,
+      "prix": 135.0,
       "lat": 48.40924,
       "lon": -71.052572
     },
