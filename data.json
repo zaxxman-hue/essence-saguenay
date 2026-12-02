@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "02/12/2026 17:56",
-  "derniere_verification": "02/12/2026 17:56:43",
-  "fichier_source": "stations-20261202175500.xlsx",
+  "mise_a_jour": "02/12/2026 18:21",
+  "derniere_verification": "02/12/2026 18:21:52",
+  "fichier_source": "stations-20261202182000.xlsx",
   "total": 77,
   "stations": [
     {
@@ -317,12 +317,20 @@
       "lon": -71.260593
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "4500 rte Mathias, Saguenay",
-      "ville": "Saguenay",
+      "banniere": "R.L.",
+      "adresse": "1224 boul. Sainte-Geneviève, Saguenay",
+      "ville": "Chicoutimi",
       "prix": 149.4,
-      "lat": 48.5064,
-      "lon": -71.270068
+      "lat": 48.452384,
+      "lon": -71.094392
+    },
+    {
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 149.4,
+      "lat": 48.317822,
+      "lon": -70.861146
     },
     {
       "banniere": "Esso",
@@ -331,14 +339,6 @@
       "prix": 149.4,
       "lat": 48.373886,
       "lon": -71.091169
-    },
-    {
-      "banniere": "Irving",
-      "adresse": "2005 boul. Mellon, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 149.4,
-      "lat": 48.424585,
-      "lon": -71.180502
     },
     {
       "banniere": "Shell",
@@ -389,12 +389,12 @@
       "lon": -71.277321
     },
     {
-      "banniere": "Nutrinor Énergies",
-      "adresse": "5850 boul. Talbot, Saguenay",
+      "banniere": "Petro-Canada",
+      "adresse": "4500 rte Mathias, Saguenay",
       "ville": "Saguenay",
       "prix": 149.4,
-      "lat": 48.316248,
-      "lon": -71.134685
+      "lat": 48.5064,
+      "lon": -71.270068
     },
     {
       "banniere": "R.L.",
@@ -454,11 +454,11 @@
     },
     {
       "banniere": "Nutrinor Énergies",
-      "adresse": "3899 rue des Mouettes, Saguenay",
-      "ville": "Jonquiere",
+      "adresse": "5850 boul. Talbot, Saguenay",
+      "ville": "Saguenay",
       "prix": 149.4,
-      "lat": 48.396671,
-      "lon": -71.252854
+      "lat": 48.316248,
+      "lon": -71.134685
     },
     {
       "banniere": "Irving",
@@ -469,12 +469,12 @@
       "lon": -71.061332
     },
     {
-      "banniere": "R.L.",
-      "adresse": "1224 boul. Sainte-Geneviève, Saguenay",
-      "ville": "Chicoutimi",
+      "banniere": "Irving",
+      "adresse": "2005 boul. Mellon, Saguenay",
+      "ville": "Jonquiere",
       "prix": 149.4,
-      "lat": 48.452384,
-      "lon": -71.094392
+      "lat": 48.424585,
+      "lon": -71.180502
     },
     {
       "banniere": "R.L.",
@@ -483,6 +483,14 @@
       "prix": 149.4,
       "lat": 48.429329,
       "lon": -71.065922
+    },
+    {
+      "banniere": "Nutrinor Énergies",
+      "adresse": "3899 rue des Mouettes, Saguenay",
+      "ville": "Jonquiere",
+      "prix": 149.4,
+      "lat": 48.396671,
+      "lon": -71.252854
     },
     {
       "banniere": "Crevier",
@@ -502,14 +510,6 @@
     },
     {
       "banniere": "Petro-Canada",
-      "adresse": "952 rue Du Boulevard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 149.9,
-      "lat": 48.307346,
-      "lon": -71.114422
-    },
-    {
-      "banniere": "Petro-Canada",
       "adresse": "391 boul. de la Grande-Baie Sud, Saguenay",
       "ville": "LaBaie",
       "prix": 149.9,
@@ -525,12 +525,12 @@
       "lon": -70.888533
     },
     {
-      "banniere": "Esso",
-      "adresse": "2615 boul. du Royaume, Saguenay",
-      "ville": "Jonquiere",
+      "banniere": "Petro-Canada",
+      "adresse": "952 rue Du Boulevard, Saguenay",
+      "ville": "Saguenay",
       "prix": 149.9,
-      "lat": 48.404137,
-      "lon": -71.166787
+      "lat": 48.307346,
+      "lon": -71.114422
     },
     {
       "banniere": "Nutrinor Énergies",
@@ -590,11 +590,11 @@
     },
     {
       "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
+      "adresse": "2615 boul. du Royaume, Saguenay",
+      "ville": "Jonquiere",
       "prix": 149.9,
-      "lat": 48.317822,
-      "lon": -70.861146
+      "lat": 48.404137,
+      "lon": -71.166787
     },
     {
       "banniere": "Ultramar",
