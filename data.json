@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "03/12/2026 21:54",
-  "derniere_verification": "03/12/2026 21:54:58",
-  "fichier_source": "stations-20261203215000.xlsx",
+  "mise_a_jour": "03/12/2026 22:11",
+  "derniere_verification": "03/12/2026 22:11:50",
+  "fichier_source": "stations-20261203221000.xlsx",
   "total": 78,
   "stations": [
     {
@@ -429,20 +429,20 @@
       "lon": -70.990924
     },
     {
-      "banniere": "R.L.",
-      "adresse": "5822 boul. Talbot, Saguenay",
+      "banniere": "Nutrinor Énergies",
+      "adresse": "1934 rue Saint-Jean-Baptiste, Saguenay",
       "ville": "Saguenay",
       "prix": 142.7,
-      "lat": 48.317087,
-      "lon": -71.134075
+      "lat": 48.426389,
+      "lon": -71.259018
     },
     {
-      "banniere": "Esso",
-      "adresse": "1931 boul. saint-paul, Saguenay",
-      "ville": "Jonquiere",
+      "banniere": "Petro-Canada",
+      "adresse": "641 rue Delisle, Saguenay",
+      "ville": "Chicoutimi",
       "prix": 142.7,
-      "lat": 48.395019,
-      "lon": -71.106094
+      "lat": 48.454243,
+      "lon": -71.061125
     },
     {
       "banniere": "Shell",
@@ -461,14 +461,6 @@
       "lon": -71.065681
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "641 rue Delisle, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 142.7,
-      "lat": 48.454243,
-      "lon": -71.061125
-    },
-    {
       "banniere": "R.L.",
       "adresse": "1845 boul. Tadoussac, Saguenay",
       "ville": "Chicoutimi",
@@ -477,12 +469,36 @@
       "lon": -71.051019
     },
     {
+      "banniere": "R.L.",
+      "adresse": "5822 boul. Talbot, Saguenay",
+      "ville": "Saguenay",
+      "prix": 142.7,
+      "lat": 48.317087,
+      "lon": -71.134075
+    },
+    {
       "banniere": "Harnois",
       "adresse": "1285 rue Des Champs-Élysées, Saguenay",
       "ville": "Chicoutimi",
       "prix": 142.7,
       "lat": 48.406769,
       "lon": -71.051965
+    },
+    {
+      "banniere": "Esso",
+      "adresse": "1931 boul. saint-paul, Saguenay",
+      "ville": "Jonquiere",
+      "prix": 142.7,
+      "lat": 48.395019,
+      "lon": -71.106094
+    },
+    {
+      "banniere": "Petro-Canada",
+      "adresse": "1001 boul. Sainte-Geneviève, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 142.9,
+      "lat": 48.450526,
+      "lon": -71.088774
     },
     {
       "banniere": "Irving",
@@ -494,11 +510,11 @@
     },
     {
       "banniere": "Petro-Canada",
-      "adresse": "1001 boul. Sainte-Geneviève, Saguenay",
-      "ville": "Chicoutimi",
+      "adresse": "81 rue Price ouest, Saguenay",
+      "ville": "Jonquiere",
       "prix": 142.9,
-      "lat": 48.450526,
-      "lon": -71.088774
+      "lat": 48.425808,
+      "lon": -71.071138
     },
     {
       "banniere": "Nutrinor Énergies",
@@ -510,11 +526,11 @@
     },
     {
       "banniere": "Petro-Canada",
-      "adresse": "81 rue Price ouest, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 142.9,
-      "lat": 48.425808,
-      "lon": -71.071138
+      "adresse": "952 rue Du Boulevard, Saguenay",
+      "ville": "Saguenay",
+      "prix": 143.4,
+      "lat": 48.307346,
+      "lon": -71.114422
     },
     {
       "banniere": "Inconnue",
@@ -523,14 +539,6 @@
       "prix": 143.4,
       "lat": 48.412108,
       "lon": -71.231414
-    },
-    {
-      "banniere": "Petro-Canada",
-      "adresse": "952 rue Du Boulevard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 143.4,
-      "lat": 48.307346,
-      "lon": -71.114422
     },
     {
       "banniere": "Énergie DDF",
@@ -547,14 +555,6 @@
       "prix": 143.9,
       "lat": 48.5064,
       "lon": -71.270068
-    },
-    {
-      "banniere": "Nutrinor Énergies",
-      "adresse": "1934 rue Saint-Jean-Baptiste, Saguenay",
-      "ville": "Saguenay",
-      "prix": 143.9,
-      "lat": 48.426389,
-      "lon": -71.259018
     },
     {
       "banniere": "R.L.",
