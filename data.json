@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "03/12/2026 21:04",
-  "derniere_verification": "03/12/2026 21:04:04",
-  "fichier_source": "stations-20261203210000.xlsx",
+  "mise_a_jour": "03/12/2026 21:16",
+  "derniere_verification": "03/12/2026 21:16:56",
+  "fichier_source": "stations-20261203211500.xlsx",
   "total": 78,
   "stations": [
     {
@@ -568,7 +568,7 @@
       "banniere": "Petro-Canada",
       "adresse": "4391 rte Saint-Léonard, Saguenay",
       "ville": "Saguenay",
-      "prix": 143.9,
+      "prix": 144.7,
       "lat": 48.470796,
       "lon": -71.277321
     },
