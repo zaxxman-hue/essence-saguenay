@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "03/12/2026 17:22",
-  "derniere_verification": "03/12/2026 17:22:51",
-  "fichier_source": "stations-20261203172000.xlsx",
+  "mise_a_jour": "03/12/2026 17:45",
+  "derniere_verification": "03/12/2026 17:45:43",
+  "fichier_source": "stations-20261203174500.xlsx",
   "total": 77,
   "stations": [
     {
@@ -501,12 +501,12 @@
       "lon": -71.231414
     },
     {
-      "banniere": "Ultramar",
-      "adresse": "2681 Boul. du Royaume, SAGUENAY",
+      "banniere": "Esso",
+      "adresse": "2615 boul. du Royaume, Saguenay",
       "ville": "Jonquiere",
       "prix": 143.9,
-      "lat": 48.404702,
-      "lon": -71.171977
+      "lat": 48.404137,
+      "lon": -71.166787
     },
     {
       "banniere": "Petro-Canada",
@@ -517,28 +517,20 @@
       "lon": -71.19486
     },
     {
+      "banniere": "Ultramar",
+      "adresse": "2681 Boul. du Royaume, SAGUENAY",
+      "ville": "Jonquiere",
+      "prix": 143.9,
+      "lat": 48.404702,
+      "lon": -71.171977
+    },
+    {
       "banniere": "Nutrinor Énergies",
       "adresse": "1934 rue Saint-Jean-Baptiste, Saguenay",
       "ville": "Saguenay",
       "prix": 143.9,
       "lat": 48.426389,
       "lon": -71.259018
-    },
-    {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 143.9,
-      "lat": 48.317822,
-      "lon": -70.861146
-    },
-    {
-      "banniere": "Esso",
-      "adresse": "2615 boul. du Royaume, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 143.9,
-      "lat": 48.404137,
-      "lon": -71.166787
     },
     {
       "banniere": "R.L.",
@@ -550,19 +542,19 @@
     },
     {
       "banniere": "Petro-Canada",
-      "adresse": "4391 rte Saint-Léonard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 144.7,
-      "lat": 48.470796,
-      "lon": -71.277321
-    },
-    {
-      "banniere": "Petro-Canada",
       "adresse": "4500 rte Mathias, Saguenay",
       "ville": "Saguenay",
       "prix": 144.7,
       "lat": 48.5064,
       "lon": -71.270068
+    },
+    {
+      "banniere": "Petro-Canada",
+      "adresse": "4391 rte Saint-Léonard, Saguenay",
+      "ville": "Saguenay",
+      "prix": 144.7,
+      "lat": 48.470796,
+      "lon": -71.277321
     },
     {
       "banniere": "Crevier",
@@ -581,6 +573,14 @@
       "lon": -71.242838
     },
     {
+      "banniere": "Énergie Express BD",
+      "adresse": "3421 rte Saint-Léonard, Saguenay",
+      "ville": "Saguenay",
+      "prix": 149.4,
+      "lat": 48.458548,
+      "lon": -71.260593
+    },
+    {
       "banniere": "Irving",
       "adresse": "2082 rue Roussel, Saguenay",
       "ville": "Chicoutimi",
@@ -589,12 +589,12 @@
       "lon": -71.061332
     },
     {
-      "banniere": "Énergie Express BD",
-      "adresse": "3421 rte Saint-Léonard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 149.4,
-      "lat": 48.458548,
-      "lon": -71.260593
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 149.9,
+      "lat": 48.317822,
+      "lon": -70.861146
     },
     {
       "banniere": "Shell",
