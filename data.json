@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "04/12/2026 11:09",
-  "derniere_verification": "04/12/2026 11:09:01",
-  "fichier_source": "stations-20261204110500.xlsx",
+  "mise_a_jour": "04/12/2026 11:22",
+  "derniere_verification": "04/12/2026 11:22:23",
+  "fichier_source": "stations-20261204112000.xlsx",
   "total": 78,
   "stations": [
     {
@@ -557,20 +557,20 @@
       "lon": -71.231414
     },
     {
+      "banniere": "R.L.",
+      "adresse": "1162 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 143.9,
+      "lat": 48.32626,
+      "lon": -70.873104
+    },
+    {
       "banniere": "Esso",
       "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
       "ville": "LaBaie",
       "prix": 143.9,
       "lat": 48.317822,
       "lon": -70.861146
-    },
-    {
-      "banniere": "Petro-Canada",
-      "adresse": "4391 rte Saint-Léonard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 143.9,
-      "lat": 48.470796,
-      "lon": -71.277321
     },
     {
       "banniere": "Petro-Canada",
@@ -581,12 +581,12 @@
       "lon": -71.270068
     },
     {
-      "banniere": "R.L.",
-      "adresse": "1162 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 143.9,
-      "lat": 48.32626,
-      "lon": -70.873104
+      "banniere": "Petro-Canada",
+      "adresse": "4391 rte Saint-Léonard, Saguenay",
+      "ville": "Saguenay",
+      "prix": 144.7,
+      "lat": 48.470796,
+      "lon": -71.277321
     },
     {
       "banniere": "Crevier",
