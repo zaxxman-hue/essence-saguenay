@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "03/12/2026 22:41",
-  "derniere_verification": "03/12/2026 22:41:53",
-  "fichier_source": "stations-20261203224000.xlsx",
+  "mise_a_jour": "04/12/2026 01:22",
+  "derniere_verification": "04/12/2026 01:22:27",
+  "fichier_source": "stations-20261204012000.xlsx",
   "total": 78,
   "stations": [
     {
@@ -134,11 +134,11 @@
     },
     {
       "banniere": "R.L.",
-      "adresse": "68 boul. du Saguenay est, Saguenay",
+      "adresse": "281 boul. Tadoussac, Saguenay",
       "ville": "Chicoutimi",
       "prix": 142.7,
-      "lat": 48.429329,
-      "lon": -71.065922
+      "lat": 48.458572,
+      "lon": -71.00279
     },
     {
       "banniere": "Irving",
@@ -198,6 +198,14 @@
     },
     {
       "banniere": "R.L.",
+      "adresse": "68 boul. du Saguenay est, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 142.7,
+      "lat": 48.429329,
+      "lon": -71.065922
+    },
+    {
+      "banniere": "R.L.",
       "adresse": "1224 boul. Sainte-Geneviève, Saguenay",
       "ville": "Chicoutimi",
       "prix": 142.7,
@@ -205,20 +213,12 @@
       "lon": -71.094392
     },
     {
-      "banniere": "R.L.",
-      "adresse": "281 boul. Tadoussac, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 142.7,
-      "lat": 48.458572,
-      "lon": -71.00279
-    },
-    {
-      "banniere": "Petro-Canada",
-      "adresse": "391 boul. de la Grande-Baie Sud, Saguenay",
+      "banniere": "Irving",
+      "adresse": "1542 rue Bagot, Saguenay",
       "ville": "LaBaie",
       "prix": 142.7,
-      "lat": 48.331986,
-      "lon": -70.881141
+      "lat": 48.337232,
+      "lon": -70.888533
     },
     {
       "banniere": "Petro-Canada",
@@ -301,12 +301,12 @@
       "lon": -70.882167
     },
     {
-      "banniere": "R.L.",
-      "adresse": "130 rue Arthur-Hamel, Saguenay",
-      "ville": "Chicoutimi",
+      "banniere": "Petro-Canada",
+      "adresse": "391 boul. de la Grande-Baie Sud, Saguenay",
+      "ville": "LaBaie",
       "prix": 142.7,
-      "lat": 48.428994,
-      "lon": -71.027496
+      "lat": 48.331986,
+      "lon": -70.881141
     },
     {
       "banniere": "Petro-Canada",
@@ -422,11 +422,11 @@
     },
     {
       "banniere": "R.L.",
-      "adresse": "2635 boul. Saint-Jean-Baptiste, Saguenay",
+      "adresse": "130 rue Arthur-Hamel, Saguenay",
       "ville": "Chicoutimi",
       "prix": 142.7,
-      "lat": 48.395352,
-      "lon": -70.990924
+      "lat": 48.428994,
+      "lon": -71.027496
     },
     {
       "banniere": "Nutrinor Énergies",
@@ -485,12 +485,12 @@
       "lon": -71.261772
     },
     {
-      "banniere": "Ultramar",
-      "adresse": "432 Boul. Sainte-Geneviève, SAGUENAY",
+      "banniere": "R.L.",
+      "adresse": "2635 boul. Saint-Jean-Baptiste, Saguenay",
       "ville": "Chicoutimi",
       "prix": 142.7,
-      "lat": 48.442216,
-      "lon": -71.07443
+      "lat": 48.395352,
+      "lon": -70.990924
     },
     {
       "banniere": "Harnois",
@@ -501,20 +501,20 @@
       "lon": -71.051965
     },
     {
+      "banniere": "Ultramar",
+      "adresse": "432 Boul. Sainte-Geneviève, SAGUENAY",
+      "ville": "Chicoutimi",
+      "prix": 142.7,
+      "lat": 48.442216,
+      "lon": -71.07443
+    },
+    {
       "banniere": "Petro-Canada",
       "adresse": "81 rue Price ouest, Saguenay",
       "ville": "Jonquiere",
       "prix": 142.9,
       "lat": 48.425808,
       "lon": -71.071138
-    },
-    {
-      "banniere": "Irving",
-      "adresse": "1542 rue Bagot, Saguenay",
-      "ville": "LaBaie",
-      "prix": 142.9,
-      "lat": 48.337232,
-      "lon": -70.888533
     },
     {
       "banniere": "Nutrinor Énergies",
@@ -565,6 +565,14 @@
       "lon": -70.873104
     },
     {
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 143.9,
+      "lat": 48.317822,
+      "lon": -70.861146
+    },
+    {
       "banniere": "Petro-Canada",
       "adresse": "4500 rte Mathias, Saguenay",
       "ville": "Saguenay",
@@ -603,14 +611,6 @@
       "prix": 149.9,
       "lat": 48.330239,
       "lon": -70.890031
-    },
-    {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 149.9,
-      "lat": 48.317822,
-      "lon": -70.861146
     },
     {
       "banniere": "Harnois",
