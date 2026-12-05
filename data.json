@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "05/12/2026 21:07",
-  "derniere_verification": "05/12/2026 21:07:04",
-  "fichier_source": "stations-20261205210500.xlsx",
+  "mise_a_jour": "05/12/2026 21:21",
+  "derniere_verification": "05/12/2026 21:21:47",
+  "fichier_source": "stations-20261205212001.xlsx",
   "total": 78,
   "stations": [
     {
@@ -301,6 +301,14 @@
       "lon": -71.094182
     },
     {
+      "banniere": "Ultramar",
+      "adresse": "377 rue Sainte Anne, SAGUENAY",
+      "ville": "Jonquiere",
+      "prix": 142.7,
+      "lat": 48.42592,
+      "lon": -71.068372
+    },
+    {
       "banniere": "Esso",
       "adresse": "1931 boul. saint-paul, Saguenay",
       "ville": "Jonquiere",
@@ -315,14 +323,6 @@
       "prix": 142.7,
       "lat": 48.425557,
       "lon": -71.26138
-    },
-    {
-      "banniere": "R.L.",
-      "adresse": "281 boul. Tadoussac, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 142.7,
-      "lat": 48.458572,
-      "lon": -71.00279
     },
     {
       "banniere": "Esso",
@@ -422,11 +422,11 @@
     },
     {
       "banniere": "Ultramar",
-      "adresse": "377 rue Sainte Anne, SAGUENAY",
-      "ville": "Jonquiere",
+      "adresse": "1333 Boul. du Royaume est, SAGUENAY",
+      "ville": "Saguenay",
       "prix": 142.7,
-      "lat": 48.42592,
-      "lon": -71.068372
+      "lat": 48.387452,
+      "lon": -71.114645
     },
     {
       "banniere": "Shell",
@@ -485,12 +485,12 @@
       "lon": -70.881141
     },
     {
-      "banniere": "Ultramar",
-      "adresse": "1333 Boul. du Royaume est, SAGUENAY",
-      "ville": "Saguenay",
+      "banniere": "R.L.",
+      "adresse": "281 boul. Tadoussac, Saguenay",
+      "ville": "Chicoutimi",
       "prix": 142.7,
-      "lat": 48.387452,
-      "lon": -71.114645
+      "lat": 48.458572,
+      "lon": -71.00279
     },
     {
       "banniere": "Shell",
@@ -502,19 +502,19 @@
     },
     {
       "banniere": "Irving",
-      "adresse": "1542 rue Bagot, Saguenay",
-      "ville": "LaBaie",
-      "prix": 142.7,
-      "lat": 48.337232,
-      "lon": -70.888533
-    },
-    {
-      "banniere": "Irving",
       "adresse": "2082 rue Roussel, Saguenay",
       "ville": "Chicoutimi",
       "prix": 142.7,
       "lat": 48.438557,
       "lon": -71.061332
+    },
+    {
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 142.9,
+      "lat": 48.317822,
+      "lon": -70.861146
     },
     {
       "banniere": "Petro-Canada",
@@ -533,12 +533,12 @@
       "lon": -71.071138
     },
     {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "banniere": "Irving",
+      "adresse": "1542 rue Bagot, Saguenay",
       "ville": "LaBaie",
       "prix": 142.9,
-      "lat": 48.317822,
-      "lon": -70.861146
+      "lat": 48.337232,
+      "lon": -70.888533
     },
     {
       "banniere": "Nutrinor Énergies",
