@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "04/12/2026 23:59",
-  "derniere_verification": "04/12/2026 23:59:41",
-  "fichier_source": "stations-20261204235500.xlsx",
+  "mise_a_jour": "05/12/2026 00:34",
+  "derniere_verification": "05/12/2026 00:34:22",
+  "fichier_source": "stations-20261205003000.xlsx",
   "total": 78,
   "stations": [
     {
@@ -581,6 +581,14 @@
       "lon": -71.260593
     },
     {
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 143.9,
+      "lat": 48.317822,
+      "lon": -70.861146
+    },
+    {
       "banniere": "Petro-Canada",
       "adresse": "4500 rte Mathias, Saguenay",
       "ville": "Saguenay",
@@ -603,14 +611,6 @@
       "prix": 149.9,
       "lat": 48.330239,
       "lon": -70.890031
-    },
-    {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 149.9,
-      "lat": 48.317822,
-      "lon": -70.861146
     },
     {
       "banniere": "Harnois",
