@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "06/12/2026 22:36",
-  "derniere_verification": "06/12/2026 22:36:11",
-  "fichier_source": "stations-20261206223500.xlsx",
+  "mise_a_jour": "06/12/2026 22:50",
+  "derniere_verification": "06/12/2026 22:50:22",
+  "fichier_source": "stations-20261206225000.xlsx",
   "total": 78,
   "stations": [
     {
@@ -421,12 +421,12 @@
       "lon": -71.067338
     },
     {
-      "banniere": "Nutrinor Énergies",
-      "adresse": "1360 boul. Saint-Paul, Saguenay",
+      "banniere": "Canadian Tire",
+      "adresse": "3580 boul. Harvey, Saguenay",
       "ville": "Jonquiere",
       "prix": 142.7,
-      "lat": 48.407448,
-      "lon": -71.094182
+      "lat": 48.412676,
+      "lon": -71.23162
     },
     {
       "banniere": "Shell",
@@ -485,20 +485,20 @@
       "lon": -70.881141
     },
     {
-      "banniere": "Irving",
-      "adresse": "2082 rue Roussel, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 142.7,
-      "lat": 48.438557,
-      "lon": -71.061332
-    },
-    {
-      "banniere": "Canadian Tire",
-      "adresse": "3580 boul. Harvey, Saguenay",
+      "banniere": "Nutrinor Énergies",
+      "adresse": "1360 boul. Saint-Paul, Saguenay",
       "ville": "Jonquiere",
       "prix": 142.7,
-      "lat": 48.412676,
-      "lon": -71.23162
+      "lat": 48.407448,
+      "lon": -71.094182
+    },
+    {
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 142.7,
+      "lat": 48.317822,
+      "lon": -70.861146
     },
     {
       "banniere": "R.L.",
@@ -509,12 +509,12 @@
       "lon": -71.00279
     },
     {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 142.9,
-      "lat": 48.317822,
-      "lon": -70.861146
+      "banniere": "Irving",
+      "adresse": "2082 rue Roussel, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 142.7,
+      "lat": 48.438557,
+      "lon": -71.061332
     },
     {
       "banniere": "Petro-Canada",
