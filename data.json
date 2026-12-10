@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "10/12/2026 00:59",
-  "derniere_verification": "10/12/2026 00:59:33",
-  "fichier_source": "stations-20261210005501.xlsx",
+  "mise_a_jour": "10/12/2026 01:17",
+  "derniere_verification": "10/12/2026 01:17:53",
+  "fichier_source": "stations-20261210011500.xlsx",
   "total": 79,
   "stations": [
     {
@@ -37,12 +37,12 @@
       "lon": -71.054487
     },
     {
-      "banniere": "Harnois",
-      "adresse": "1821 rue Sainte-Famille, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 135.8,
-      "lat": 48.431009,
-      "lon": -71.233782
+      "banniere": "Shell",
+      "adresse": "1916 boul. Talbot, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 135.1,
+      "lat": 48.394683,
+      "lon": -71.070736
     },
     {
       "banniere": "Pétro-T",
@@ -101,12 +101,12 @@
       "lon": -70.990331
     },
     {
-      "banniere": "Esso",
-      "adresse": "2615 boul. du Royaume, Saguenay",
+      "banniere": "Harnois",
+      "adresse": "1821 rue Sainte-Famille, Saguenay",
       "ville": "Jonquiere",
       "prix": 135.8,
-      "lat": 48.404137,
-      "lon": -71.166787
+      "lat": 48.431009,
+      "lon": -71.233782
     },
     {
       "banniere": "Esso",
@@ -149,12 +149,12 @@
       "lon": -71.250599
     },
     {
-      "banniere": "Shell",
-      "adresse": "1916 boul. Talbot, Saguenay",
-      "ville": "Chicoutimi",
+      "banniere": "Ultramar",
+      "adresse": "1333 Boul. du Royaume est, SAGUENAY",
+      "ville": "Saguenay",
       "prix": 135.8,
-      "lat": 48.394683,
-      "lon": -71.070736
+      "lat": 48.387452,
+      "lon": -71.114645
     },
     {
       "banniere": "Canadian Tire",
@@ -206,11 +206,11 @@
     },
     {
       "banniere": "Petro-Canada",
-      "adresse": "1755 boul. Sainte-Geneviève, Saguenay",
-      "ville": "Chicoutimi",
+      "adresse": "3997 boul. Harvey, Saguenay",
+      "ville": "Saguenay",
       "prix": 135.8,
-      "lat": 48.454509,
-      "lon": -71.111521
+      "lat": 48.414704,
+      "lon": -71.259124
     },
     {
       "banniere": "Petro-Canada",
@@ -229,12 +229,12 @@
       "lon": -71.234995
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "3997 boul. Harvey, Saguenay",
-      "ville": "Saguenay",
+      "banniere": "Esso",
+      "adresse": "2615 boul. du Royaume, Saguenay",
+      "ville": "Jonquiere",
       "prix": 135.8,
-      "lat": 48.414704,
-      "lon": -71.259124
+      "lat": 48.404137,
+      "lon": -71.166787
     },
     {
       "banniere": "Irving",
@@ -277,12 +277,12 @@
       "lon": -71.23757
     },
     {
-      "banniere": "Ultramar",
-      "adresse": "1333 Boul. du Royaume est, SAGUENAY",
-      "ville": "Saguenay",
+      "banniere": "Petro-Canada",
+      "adresse": "1755 boul. Sainte-Geneviève, Saguenay",
+      "ville": "Chicoutimi",
       "prix": 135.8,
-      "lat": 48.387452,
-      "lon": -71.114645
+      "lat": 48.454509,
+      "lon": -71.111521
     },
     {
       "banniere": "Nutrinor Énergies",
