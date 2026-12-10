@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "10/12/2026 02:34",
-  "derniere_verification": "10/12/2026 02:34:26",
-  "fichier_source": "stations-20261210023000.xlsx",
+  "mise_a_jour": "10/12/2026 03:24",
+  "derniere_verification": "10/12/2026 03:24:18",
+  "fichier_source": "stations-20261210032000.xlsx",
   "total": 79,
   "stations": [
     {
@@ -22,11 +22,11 @@
     },
     {
       "banniere": "Esso",
-      "adresse": "1455 boul. Talbot, Saguenay",
-      "ville": "Chicoutimi",
+      "adresse": "1931 boul. saint-paul, Saguenay",
+      "ville": "Jonquiere",
       "prix": 135.1,
-      "lat": 48.403131,
-      "lon": -71.059187
+      "lat": 48.395019,
+      "lon": -71.106094
     },
     {
       "banniere": "Ultramar",
@@ -61,12 +61,12 @@
       "lon": -71.054487
     },
     {
-      "banniere": "Ultramar",
-      "adresse": "1333 Boul. du Royaume est, SAGUENAY",
-      "ville": "Saguenay",
+      "banniere": "Esso",
+      "adresse": "1455 boul. Talbot, Saguenay",
+      "ville": "Chicoutimi",
       "prix": 135.1,
-      "lat": 48.387452,
-      "lon": -71.114645
+      "lat": 48.403131,
+      "lon": -71.059187
     },
     {
       "banniere": "Shell",
@@ -77,12 +77,12 @@
       "lon": -71.070736
     },
     {
-      "banniere": "Harnois",
-      "adresse": "1476 boul. du Saguenay est, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 135.8,
-      "lat": 48.42632,
-      "lon": -71.023248
+      "banniere": "Ultramar",
+      "adresse": "1333 Boul. du Royaume est, SAGUENAY",
+      "ville": "Saguenay",
+      "prix": 135.1,
+      "lat": 48.387452,
+      "lon": -71.114645
     },
     {
       "banniere": "Harnois",
@@ -93,12 +93,12 @@
       "lon": -71.067443
     },
     {
-      "banniere": "Ultramar",
-      "adresse": "2681 Boul. du Royaume, SAGUENAY",
-      "ville": "Jonquiere",
+      "banniere": "Harnois",
+      "adresse": "1476 boul. du Saguenay est, Saguenay",
+      "ville": "Chicoutimi",
       "prix": 135.8,
-      "lat": 48.404702,
-      "lon": -71.171977
+      "lat": 48.42632,
+      "lon": -71.023248
     },
     {
       "banniere": "Harnois",
@@ -118,11 +118,11 @@
     },
     {
       "banniere": "Ultramar",
-      "adresse": "432 Boul. Sainte-Geneviève, SAGUENAY",
-      "ville": "Chicoutimi",
+      "adresse": "2681 Boul. du Royaume, SAGUENAY",
+      "ville": "Jonquiere",
       "prix": 135.8,
-      "lat": 48.442216,
-      "lon": -71.07443
+      "lat": 48.404702,
+      "lon": -71.171977
     },
     {
       "banniere": "Pétro-T",
@@ -245,12 +245,12 @@
       "lon": -71.180502
     },
     {
-      "banniere": "Esso",
-      "adresse": "1931 boul. saint-paul, Saguenay",
-      "ville": "Jonquiere",
+      "banniere": "Ultramar",
+      "adresse": "432 Boul. Sainte-Geneviève, SAGUENAY",
+      "ville": "Chicoutimi",
       "prix": 135.8,
-      "lat": 48.395019,
-      "lon": -71.106094
+      "lat": 48.442216,
+      "lon": -71.07443
     },
     {
       "banniere": "Harnois",
