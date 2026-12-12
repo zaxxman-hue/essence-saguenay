@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "12/12/2026 19:27",
-  "derniere_verification": "12/12/2026 19:27:01",
-  "fichier_source": "stations-20261212192500.xlsx",
+  "mise_a_jour": "12/12/2026 21:49",
+  "derniere_verification": "12/12/2026 21:49:37",
+  "fichier_source": "stations-20261212214501.xlsx",
   "total": 79,
   "stations": [
     {
@@ -349,12 +349,12 @@
       "lon": -70.882167
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "641 rue Delisle, Saguenay",
-      "ville": "Chicoutimi",
+      "banniere": "Esso",
+      "adresse": "2319 rue Saint-Jean-Baptiste, Saguenay",
+      "ville": "Saguenay",
       "prix": 130.9,
-      "lat": 48.454243,
-      "lon": -71.061125
+      "lat": 48.411254,
+      "lon": -71.261772
     },
     {
       "banniere": "Nutrinor Énergies",
@@ -389,12 +389,12 @@
       "lon": -71.054487
     },
     {
-      "banniere": "Esso",
-      "adresse": "2319 rue Saint-Jean-Baptiste, Saguenay",
-      "ville": "Saguenay",
+      "banniere": "Nutrinor Énergies",
+      "adresse": "1623 rue Bagot, Saguenay",
+      "ville": "LaBaie",
       "prix": 130.9,
-      "lat": 48.411254,
-      "lon": -71.261772
+      "lat": 48.336456,
+      "lon": -70.889349
     },
     {
       "banniere": "Esso",
@@ -413,12 +413,28 @@
       "lon": -71.242838
     },
     {
+      "banniere": "Petro-Canada",
+      "adresse": "641 rue Delisle, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 130.9,
+      "lat": 48.454243,
+      "lon": -71.061125
+    },
+    {
       "banniere": "Inconnue",
       "adresse": "3575 boul. Harvey, Saguenay",
       "ville": "Jonquiere",
       "prix": 131.4,
       "lat": 48.412108,
       "lon": -71.231414
+    },
+    {
+      "banniere": "Irving",
+      "adresse": "4024 boul. du Royaume, Saguenay",
+      "ville": "Saguenay",
+      "prix": 131.6,
+      "lat": 48.425557,
+      "lon": -71.26138
     },
     {
       "banniere": "Couche-Tard",
@@ -430,11 +446,11 @@
     },
     {
       "banniere": "Irving",
-      "adresse": "4024 boul. du Royaume, Saguenay",
-      "ville": "Saguenay",
+      "adresse": "3754 boul. du Royaume, Saguenay",
+      "ville": "Jonquiere",
       "prix": 131.6,
-      "lat": 48.425557,
-      "lon": -71.26138
+      "lat": 48.422936,
+      "lon": -71.243563
     },
     {
       "banniere": "Petro-Canada",
@@ -443,14 +459,6 @@
       "prix": 131.6,
       "lat": 48.307346,
       "lon": -71.114422
-    },
-    {
-      "banniere": "Irving",
-      "adresse": "3754 boul. du Royaume, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 131.6,
-      "lat": 48.422936,
-      "lon": -71.243563
     },
     {
       "banniere": "Ultramar",
@@ -470,14 +478,6 @@
     },
     {
       "banniere": "Petro-Canada",
-      "adresse": "4500 rte Mathias, Saguenay",
-      "ville": "Saguenay",
-      "prix": 132.9,
-      "lat": 48.5064,
-      "lon": -71.270068
-    },
-    {
-      "banniere": "Petro-Canada",
       "adresse": "4391 rte Saint-Léonard, Saguenay",
       "ville": "Saguenay",
       "prix": 132.9,
@@ -485,12 +485,12 @@
       "lon": -71.277321
     },
     {
-      "banniere": "Nutrinor Énergies",
-      "adresse": "1623 rue Bagot, Saguenay",
-      "ville": "LaBaie",
-      "prix": 133.9,
-      "lat": 48.336456,
-      "lon": -70.889349
+      "banniere": "Petro-Canada",
+      "adresse": "4500 rte Mathias, Saguenay",
+      "ville": "Saguenay",
+      "prix": 132.9,
+      "lat": 48.5064,
+      "lon": -71.270068
     },
     {
       "banniere": "Esso",
