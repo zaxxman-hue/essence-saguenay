@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "11/12/2026 23:03",
-  "derniere_verification": "11/12/2026 23:03:40",
-  "fichier_source": "stations-20261211230000.xlsx",
+  "mise_a_jour": "12/12/2026 00:56",
+  "derniere_verification": "12/12/2026 00:56:43",
+  "fichier_source": "stations-20261212005500.xlsx",
   "total": 79,
   "stations": [
     {
@@ -510,11 +510,11 @@
     },
     {
       "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 136.9,
-      "lat": 48.317822,
-      "lon": -70.861146
+      "adresse": "3003 rue du Plein air, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 135.4,
+      "lat": 48.373886,
+      "lon": -71.091169
     },
     {
       "banniere": "R.L.",
@@ -526,11 +526,11 @@
     },
     {
       "banniere": "Esso",
-      "adresse": "3003 rue du Plein air, Saguenay",
-      "ville": "Chicoutimi",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
       "prix": 139.9,
-      "lat": 48.373886,
-      "lon": -71.091169
+      "lat": 48.317822,
+      "lon": -70.861146
     },
     {
       "banniere": "R.L.",
