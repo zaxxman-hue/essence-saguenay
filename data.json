@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "12/12/2026 16:21",
-  "derniere_verification": "12/12/2026 16:21:53",
-  "fichier_source": "stations-20261212162000.xlsx",
+  "mise_a_jour": "12/12/2026 19:27",
+  "derniere_verification": "12/12/2026 19:27:01",
+  "fichier_source": "stations-20261212192500.xlsx",
   "total": 79,
   "stations": [
     {
@@ -485,20 +485,20 @@
       "lon": -71.277321
     },
     {
-      "banniere": "Irving",
-      "adresse": "2082 rue Roussel, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 133.7,
-      "lat": 48.438557,
-      "lon": -71.061332
-    },
-    {
       "banniere": "Nutrinor Énergies",
       "adresse": "1623 rue Bagot, Saguenay",
       "ville": "LaBaie",
       "prix": 133.9,
       "lat": 48.336456,
       "lon": -70.889349
+    },
+    {
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 136.9,
+      "lat": 48.317822,
+      "lon": -70.861146
     },
     {
       "banniere": "Esso",
@@ -525,12 +525,12 @@
       "lon": -71.094392
     },
     {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
+      "banniere": "Irving",
+      "adresse": "2082 rue Roussel, Saguenay",
+      "ville": "Chicoutimi",
       "prix": 139.9,
-      "lat": 48.317822,
-      "lon": -70.861146
+      "lat": 48.438557,
+      "lon": -71.061332
     },
     {
       "banniere": "R.L.",
