@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "14/12/2026 16:44",
-  "derniere_verification": "14/12/2026 16:44:05",
-  "fichier_source": "stations-20261214164000.xlsx",
+  "mise_a_jour": "14/12/2026 20:38",
+  "derniere_verification": "14/12/2026 20:38:02",
+  "fichier_source": "stations-20261214203500.xlsx",
   "total": 79,
   "stations": [
     {
@@ -582,6 +582,22 @@
     },
     {
       "banniere": "Petro-Canada",
+      "adresse": "4391 rte Saint-Léonard, Saguenay",
+      "ville": "Saguenay",
+      "prix": 132.9,
+      "lat": 48.470796,
+      "lon": -71.277321
+    },
+    {
+      "banniere": "Énergie Express BD",
+      "adresse": "3421 rte Saint-Léonard, Saguenay",
+      "ville": "Saguenay",
+      "prix": 132.9,
+      "lat": 48.458548,
+      "lon": -71.260593
+    },
+    {
+      "banniere": "Petro-Canada",
       "adresse": "4500 rte Mathias, Saguenay",
       "ville": "Saguenay",
       "prix": 132.9,
@@ -589,12 +605,12 @@
       "lon": -71.270068
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "4391 rte Saint-Léonard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 132.9,
-      "lat": 48.470796,
-      "lon": -71.277321
+      "banniere": "Crevier",
+      "adresse": "5251 ch. du Quai, Saguenay",
+      "ville": "Jonquiere",
+      "prix": 139.8,
+      "lat": 48.353958,
+      "lon": -71.324386
     },
     {
       "banniere": "Shell",
@@ -603,22 +619,6 @@
       "prix": 139.9,
       "lat": 48.330239,
       "lon": -70.890031
-    },
-    {
-      "banniere": "Énergie Express BD",
-      "adresse": "3421 rte Saint-Léonard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 143.9,
-      "lat": 48.458548,
-      "lon": -71.260593
-    },
-    {
-      "banniere": "Crevier",
-      "adresse": "5251 ch. du Quai, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 144.8,
-      "lat": 48.353958,
-      "lon": -71.324386
     },
     {
       "banniere": "Petro-Canada",
