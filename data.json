@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "17/12/2026 02:38",
-  "derniere_verification": "17/12/2026 02:38:53",
-  "fichier_source": "stations-20261217023500.xlsx",
+  "mise_a_jour": "17/12/2026 02:56",
+  "derniere_verification": "17/12/2026 02:56:19",
+  "fichier_source": "stations-20261217025500.xlsx",
   "total": 79,
   "stations": [
     {
@@ -22,19 +22,19 @@
     },
     {
       "banniere": "Shell",
-      "adresse": "1916 boul. Talbot, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 130.2,
-      "lat": 48.394683,
-      "lon": -71.070736
-    },
-    {
-      "banniere": "Shell",
       "adresse": "342 rue 6, Saguenay",
       "ville": "LaBaie",
       "prix": 139.9,
       "lat": 48.330239,
       "lon": -70.890031
+    },
+    {
+      "banniere": "Shell",
+      "adresse": "1916 boul. Talbot, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 144.4,
+      "lat": 48.394683,
+      "lon": -71.070736
     },
     {
       "banniere": "Esso",
