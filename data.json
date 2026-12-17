@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "17/12/2026 16:21",
-  "derniere_verification": "17/12/2026 16:21:27",
-  "fichier_source": "stations-20261217162000.xlsx",
+  "mise_a_jour": "17/12/2026 16:45",
+  "derniere_verification": "17/12/2026 16:45:13",
+  "fichier_source": "stations-20261217164500.xlsx",
   "total": 79,
   "stations": [
     {
@@ -421,12 +421,12 @@
       "lon": -71.261772
     },
     {
-      "banniere": "R.L.",
-      "adresse": "2635 boul. Saint-Jean-Baptiste, Saguenay",
-      "ville": "Chicoutimi",
+      "banniere": "Énergie DDF",
+      "adresse": "972 ch. de la Réserve, Saguenay",
+      "ville": "Jonquiere",
       "prix": 144.4,
-      "lat": 48.395352,
-      "lon": -70.990924
+      "lat": 48.419808,
+      "lon": -71.100018
     },
     {
       "banniere": "Petro-Canada",
@@ -437,12 +437,12 @@
       "lon": -71.061125
     },
     {
-      "banniere": "Énergie DDF",
-      "adresse": "972 ch. de la Réserve, Saguenay",
+      "banniere": "Inconnue",
+      "adresse": "3575 boul. Harvey, Saguenay",
       "ville": "Jonquiere",
       "prix": 144.4,
-      "lat": 48.419808,
-      "lon": -71.100018
+      "lat": 48.412108,
+      "lon": -71.231414
     },
     {
       "banniere": "Shell",
@@ -485,6 +485,14 @@
       "lon": -71.094182
     },
     {
+      "banniere": "R.L.",
+      "adresse": "2635 boul. Saint-Jean-Baptiste, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 144.4,
+      "lat": 48.395352,
+      "lon": -70.990924
+    },
+    {
       "banniere": "Nutrinor Énergies",
       "adresse": "5850 boul. Talbot, Saguenay",
       "ville": "Saguenay",
@@ -502,19 +510,19 @@
     },
     {
       "banniere": "Petro-Canada",
-      "adresse": "81 rue Price ouest, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 144.9,
-      "lat": 48.425808,
-      "lon": -71.071138
-    },
-    {
-      "banniere": "Petro-Canada",
       "adresse": "1001 boul. Sainte-Geneviève, Saguenay",
       "ville": "Chicoutimi",
       "prix": 144.9,
       "lat": 48.450526,
       "lon": -71.088774
+    },
+    {
+      "banniere": "Petro-Canada",
+      "adresse": "81 rue Price ouest, Saguenay",
+      "ville": "Jonquiere",
+      "prix": 144.9,
+      "lat": 48.425808,
+      "lon": -71.071138
     },
     {
       "banniere": "Shell",
@@ -523,14 +531,6 @@
       "prix": 145.4,
       "lat": 48.209145,
       "lon": -70.067898
-    },
-    {
-      "banniere": "Inconnue",
-      "adresse": "3575 boul. Harvey, Saguenay",
-      "ville": "Jonquiere",
-      "prix": 145.4,
-      "lat": 48.412108,
-      "lon": -71.231414
     },
     {
       "banniere": "Esso",
