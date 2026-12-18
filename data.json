@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "18/12/2026 10:26",
-  "derniere_verification": "18/12/2026 10:26:24",
-  "fichier_source": "stations-20261218102500.xlsx",
+  "mise_a_jour": "18/12/2026 12:15",
+  "derniere_verification": "18/12/2026 12:15:33",
+  "fichier_source": "stations-20261218121500.xlsx",
   "total": 79,
   "stations": [
     {
@@ -552,7 +552,7 @@
       "banniere": "Esso",
       "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
       "ville": "LaBaie",
-      "prix": 145.9,
+      "prix": 145.6,
       "lat": 48.317822,
       "lon": -70.861146
     },
