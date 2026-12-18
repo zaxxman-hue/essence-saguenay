@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "18/12/2026 22:13",
-  "derniere_verification": "18/12/2026 22:13:59",
-  "fichier_source": "stations-20261218221000.xlsx",
+  "mise_a_jour": "18/12/2026 22:31",
+  "derniere_verification": "18/12/2026 22:31:00",
+  "fichier_source": "stations-20261218223000.xlsx",
   "total": 77,
   "stations": [
     {
@@ -565,12 +565,12 @@
       "lon": -70.888533
     },
     {
-      "banniere": "R.L.",
-      "adresse": "1162 boul. de la Grande-Baie sud, Saguenay",
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
       "ville": "LaBaie",
       "prix": 144.9,
-      "lat": 48.32626,
-      "lon": -70.873104
+      "lat": 48.317822,
+      "lon": -70.861146
     },
     {
       "banniere": "Nutrinor Énergies",
@@ -581,12 +581,12 @@
       "lon": -70.889349
     },
     {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "banniere": "R.L.",
+      "adresse": "1162 boul. de la Grande-Baie sud, Saguenay",
       "ville": "LaBaie",
-      "prix": 145.6,
-      "lat": 48.317822,
-      "lon": -70.861146
+      "prix": 144.9,
+      "lat": 48.32626,
+      "lon": -70.873104
     },
     {
       "banniere": "Énergie Express BD",
