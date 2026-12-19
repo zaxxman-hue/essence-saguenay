@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "19/12/2026 11:42",
-  "derniere_verification": "19/12/2026 11:42:00",
-  "fichier_source": "stations-20261219114000.xlsx",
+  "mise_a_jour": "19/12/2026 13:41",
+  "derniere_verification": "19/12/2026 13:41:23",
+  "fichier_source": "stations-20261219134000.xlsx",
   "total": 77,
   "stations": [
     {
@@ -557,20 +557,20 @@
       "lon": -71.324386
     },
     {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 144.9,
-      "lat": 48.317822,
-      "lon": -70.861146
-    },
-    {
       "banniere": "Irving",
       "adresse": "2082 rue Roussel, Saguenay",
       "ville": "Chicoutimi",
       "prix": 144.9,
       "lat": 48.438557,
       "lon": -71.061332
+    },
+    {
+      "banniere": "R.L.",
+      "adresse": "1162 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 144.9,
+      "lat": 48.32626,
+      "lon": -70.873104
     },
     {
       "banniere": "Nutrinor Énergies",
@@ -581,12 +581,12 @@
       "lon": -70.889349
     },
     {
-      "banniere": "R.L.",
-      "adresse": "1162 boul. de la Grande-Baie sud, Saguenay",
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
       "ville": "LaBaie",
-      "prix": 144.9,
-      "lat": 48.32626,
-      "lon": -70.873104
+      "prix": 145.6,
+      "lat": 48.317822,
+      "lon": -70.861146
     },
     {
       "banniere": "Énergie Express BD",
