@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "21/12/2026 21:26",
-  "derniere_verification": "21/12/2026 21:26:09",
-  "fichier_source": "stations-20261221212500.xlsx",
+  "mise_a_jour": "21/12/2026 21:45",
+  "derniere_verification": "21/12/2026 21:45:11",
+  "fichier_source": "stations-20261221214500.xlsx",
   "total": 76,
   "stations": [
     {
@@ -589,20 +589,20 @@
       "lon": -71.260593
     },
     {
+      "banniere": "Harnois",
+      "adresse": "3182 rue Saguenay, Rouyn-Noranda",
+      "ville": "Saguenay",
+      "prix": 151.4,
+      "lat": 48.291928,
+      "lon": -79.03785
+    },
+    {
       "banniere": "Petro-Canada",
       "adresse": "2350 boul. Saguenay, Rouyn-Noranda",
       "ville": "Saguenay",
       "prix": 151.4,
       "lat": 48.271731,
       "lon": -79.027249
-    },
-    {
-      "banniere": "Harnois",
-      "adresse": "3182 rue Saguenay, Rouyn-Noranda",
-      "ville": "Saguenay",
-      "prix": 152.4,
-      "lat": 48.291928,
-      "lon": -79.03785
     },
     {
       "banniere": "Nutrinor Énergies",
