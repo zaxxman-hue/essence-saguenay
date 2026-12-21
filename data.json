@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "21/12/2026 20:53",
-  "derniere_verification": "21/12/2026 20:53:16",
-  "fichier_source": "stations-20261221205000.xlsx",
+  "mise_a_jour": "21/12/2026 21:11",
+  "derniere_verification": "21/12/2026 21:11:05",
+  "fichier_source": "stations-20261221211000.xlsx",
   "total": 77,
   "stations": [
     {
@@ -533,6 +533,14 @@
       "lon": -71.242838
     },
     {
+      "banniere": "Esso",
+      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
+      "ville": "LaBaie",
+      "prix": 136.5,
+      "lat": 48.317822,
+      "lon": -70.861146
+    },
+    {
       "banniere": "R.L.",
       "adresse": "1162 boul. de la Grande-Baie sud, Saguenay",
       "ville": "LaBaie",
@@ -547,14 +555,6 @@
       "prix": 136.9,
       "lat": 48.336456,
       "lon": -70.889349
-    },
-    {
-      "banniere": "Esso",
-      "adresse": "2625 boul. de la Grande-Baie sud, Saguenay",
-      "ville": "LaBaie",
-      "prix": 136.9,
-      "lat": 48.317822,
-      "lon": -70.861146
     },
     {
       "banniere": "Petro-Canada",
