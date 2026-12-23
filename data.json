@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "23/12/2026 17:06",
-  "derniere_verification": "23/12/2026 17:06:04",
-  "fichier_source": "stations-20261223170500.xlsx",
+  "mise_a_jour": "23/12/2026 17:28",
+  "derniere_verification": "23/12/2026 17:28:32",
+  "fichier_source": "stations-20261223172500.xlsx",
   "total": 76,
   "stations": [
     {
@@ -21,12 +21,12 @@
       "lon": -71.00279
     },
     {
-      "banniere": "Irving",
-      "adresse": "2082 rue Roussel, Saguenay",
+      "banniere": "Esso",
+      "adresse": "3003 rue du Plein air, Saguenay",
       "ville": "Chicoutimi",
       "prix": 134.4,
-      "lat": 48.438557,
-      "lon": -71.061332
+      "lat": 48.373886,
+      "lon": -71.091169
     },
     {
       "banniere": "Esso",
@@ -150,11 +150,11 @@
     },
     {
       "banniere": "Irving",
-      "adresse": "3754 boul. du Royaume, Saguenay",
-      "ville": "Jonquiere",
+      "adresse": "1542 rue Bagot, Saguenay",
+      "ville": "LaBaie",
       "prix": 134.9,
-      "lat": 48.422936,
-      "lon": -71.243563
+      "lat": 48.337232,
+      "lon": -70.888533
     },
     {
       "banniere": "Irving",
@@ -197,12 +197,12 @@
       "lon": -71.059187
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "1201 boul. Talbot, Saguenay",
-      "ville": "Chicoutimi",
+      "banniere": "Irving",
+      "adresse": "3754 boul. du Royaume, Saguenay",
+      "ville": "Jonquiere",
       "prix": 134.9,
-      "lat": 48.408298,
-      "lon": -71.054487
+      "lat": 48.422936,
+      "lon": -71.243563
     },
     {
       "banniere": "Harnois",
@@ -317,12 +317,12 @@
       "lon": -71.05197
     },
     {
-      "banniere": "Ultramar",
-      "adresse": "377 rue Sainte Anne, SAGUENAY",
-      "ville": "Jonquiere",
+      "banniere": "Petro-Canada",
+      "adresse": "1201 boul. Talbot, Saguenay",
+      "ville": "Chicoutimi",
       "prix": 134.9,
-      "lat": 48.42592,
-      "lon": -71.068372
+      "lat": 48.408298,
+      "lon": -71.054487
     },
     {
       "banniere": "Petro-Canada",
@@ -413,12 +413,12 @@
       "lon": -71.187357
     },
     {
-      "banniere": "Esso",
-      "adresse": "3 Rue Wing, Saguenay",
-      "ville": "Saguenay",
+      "banniere": "Ultramar",
+      "adresse": "377 rue Sainte Anne, SAGUENAY",
+      "ville": "Jonquiere",
       "prix": 134.9,
-      "lat": 48.338231,
-      "lon": -70.990331
+      "lat": 48.42592,
+      "lon": -71.068372
     },
     {
       "banniere": "Harnois",
@@ -477,12 +477,12 @@
       "lon": -71.020099
     },
     {
-      "banniere": "Harnois",
-      "adresse": "1285 rue Des Champs-Élysées, Saguenay",
-      "ville": "Chicoutimi",
+      "banniere": "Esso",
+      "adresse": "3 Rue Wing, Saguenay",
+      "ville": "Saguenay",
       "prix": 134.9,
-      "lat": 48.406769,
-      "lon": -71.051965
+      "lat": 48.338231,
+      "lon": -70.990331
     },
     {
       "banniere": "Ultramar",
@@ -493,12 +493,20 @@
       "lon": -71.07443
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "952 rue Du Boulevard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 135.4,
-      "lat": 48.307346,
-      "lon": -71.114422
+      "banniere": "Harnois",
+      "adresse": "1285 rue Des Champs-Élysées, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 134.9,
+      "lat": 48.406769,
+      "lon": -71.051965
+    },
+    {
+      "banniere": "Irving",
+      "adresse": "2082 rue Roussel, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 135.2,
+      "lat": 48.438557,
+      "lon": -71.061332
     },
     {
       "banniere": "Irving",
@@ -517,20 +525,20 @@
       "lon": -71.259018
     },
     {
+      "banniere": "Petro-Canada",
+      "adresse": "952 rue Du Boulevard, Saguenay",
+      "ville": "Saguenay",
+      "prix": 135.4,
+      "lat": 48.307346,
+      "lon": -71.114422
+    },
+    {
       "banniere": "Énergie DDF",
       "adresse": "972 ch. de la Réserve, Saguenay",
       "ville": "Jonquiere",
       "prix": 135.4,
       "lat": 48.419808,
       "lon": -71.100018
-    },
-    {
-      "banniere": "Esso",
-      "adresse": "3003 rue du Plein air, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 135.4,
-      "lat": 48.373886,
-      "lon": -71.091169
     },
     {
       "banniere": "Inconnue",
@@ -547,14 +555,6 @@
       "prix": 135.9,
       "lat": 48.209145,
       "lon": -70.067898
-    },
-    {
-      "banniere": "Irving",
-      "adresse": "1542 rue Bagot, Saguenay",
-      "ville": "LaBaie",
-      "prix": 135.9,
-      "lat": 48.337232,
-      "lon": -70.888533
     },
     {
       "banniere": "Nutrinor Énergies",
