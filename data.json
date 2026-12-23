@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "23/12/2026 01:32",
-  "derniere_verification": "23/12/2026 01:32:08",
-  "fichier_source": "stations-20261223013000.xlsx",
+  "mise_a_jour": "23/12/2026 01:55",
+  "derniere_verification": "23/12/2026 01:55:27",
+  "fichier_source": "stations-20261223015500.xlsx",
   "total": 76,
   "stations": [
     {
@@ -142,11 +142,11 @@
     },
     {
       "banniere": "Irving",
-      "adresse": "3754 boul. du Royaume, Saguenay",
-      "ville": "Jonquiere",
+      "adresse": "4024 boul. du Royaume, Saguenay",
+      "ville": "Saguenay",
       "prix": 134.9,
-      "lat": 48.422936,
-      "lon": -71.243563
+      "lat": 48.425557,
+      "lon": -71.26138
     },
     {
       "banniere": "Irving",
@@ -155,6 +155,14 @@
       "prix": 134.9,
       "lat": 48.40314,
       "lon": -71.250599
+    },
+    {
+      "banniere": "Esso",
+      "adresse": "2615 boul. du Royaume, Saguenay",
+      "ville": "Jonquiere",
+      "prix": 134.9,
+      "lat": 48.404137,
+      "lon": -71.166787
     },
     {
       "banniere": "Irving",
@@ -166,19 +174,11 @@
     },
     {
       "banniere": "Irving",
-      "adresse": "4024 boul. du Royaume, Saguenay",
-      "ville": "Saguenay",
-      "prix": 134.9,
-      "lat": 48.425557,
-      "lon": -71.26138
-    },
-    {
-      "banniere": "Petro-Canada",
-      "adresse": "2245 boul. du Saguenay, Saguenay",
+      "adresse": "3754 boul. du Royaume, Saguenay",
       "ville": "Jonquiere",
       "prix": 134.9,
-      "lat": 48.435333,
-      "lon": -71.140604
+      "lat": 48.422936,
+      "lon": -71.243563
     },
     {
       "banniere": "Petro-Canada",
@@ -325,12 +325,12 @@
       "lon": -71.068372
     },
     {
-      "banniere": "Esso",
-      "adresse": "2319 rue Saint-Jean-Baptiste, Saguenay",
-      "ville": "Saguenay",
+      "banniere": "Petro-Canada",
+      "adresse": "2245 boul. du Saguenay, Saguenay",
+      "ville": "Jonquiere",
       "prix": 134.9,
-      "lat": 48.411254,
-      "lon": -71.261772
+      "lat": 48.435333,
+      "lon": -71.140604
     },
     {
       "banniere": "Shell",
@@ -357,12 +357,12 @@
       "lon": -71.051965
     },
     {
-      "banniere": "R.L.",
-      "adresse": "45 rue Du Pont, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 135.2,
-      "lat": 48.436903,
-      "lon": -71.067338
+      "banniere": "Esso",
+      "adresse": "2319 rue Saint-Jean-Baptiste, Saguenay",
+      "ville": "Saguenay",
+      "prix": 134.9,
+      "lat": 48.411254,
+      "lon": -71.261772
     },
     {
       "banniere": "Irving",
@@ -390,11 +390,11 @@
     },
     {
       "banniere": "R.L.",
-      "adresse": "130 rue Arthur-Hamel, Saguenay",
+      "adresse": "45 rue Du Pont, Saguenay",
       "ville": "Chicoutimi",
       "prix": 135.2,
-      "lat": 48.428994,
-      "lon": -71.027496
+      "lat": 48.436903,
+      "lon": -71.067338
     },
     {
       "banniere": "R.L.",
@@ -421,20 +421,20 @@
       "lon": -71.051019
     },
     {
+      "banniere": "R.L.",
+      "adresse": "130 rue Arthur-Hamel, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 135.2,
+      "lat": 48.428994,
+      "lon": -71.027496
+    },
+    {
       "banniere": "Nutrinor Énergies",
       "adresse": "1934 rue Saint-Jean-Baptiste, Saguenay",
       "ville": "Saguenay",
       "prix": 135.4,
       "lat": 48.426389,
       "lon": -71.259018
-    },
-    {
-      "banniere": "Esso",
-      "adresse": "3003 rue du Plein air, Saguenay",
-      "ville": "Chicoutimi",
-      "prix": 135.4,
-      "lat": 48.373886,
-      "lon": -71.091169
     },
     {
       "banniere": "Inconnue",
@@ -485,12 +485,12 @@
       "lon": -71.114422
     },
     {
-      "banniere": "Shell",
-      "adresse": "60 rue Dumas, Petit-Saguenay",
-      "ville": "Saguenay",
-      "prix": 135.9,
-      "lat": 48.209145,
-      "lon": -70.067898
+      "banniere": "Esso",
+      "adresse": "3003 rue du Plein air, Saguenay",
+      "ville": "Chicoutimi",
+      "prix": 135.4,
+      "lat": 48.373886,
+      "lon": -71.091169
     },
     {
       "banniere": "Irving",
@@ -501,12 +501,12 @@
       "lon": -70.888533
     },
     {
-      "banniere": "Nutrinor Énergies",
-      "adresse": "1360 boul. Saint-Paul, Saguenay",
-      "ville": "Jonquiere",
+      "banniere": "Shell",
+      "adresse": "60 rue Dumas, Petit-Saguenay",
+      "ville": "Saguenay",
       "prix": 135.9,
-      "lat": 48.407448,
-      "lon": -71.094182
+      "lat": 48.209145,
+      "lon": -70.067898
     },
     {
       "banniere": "Petro-Canada",
@@ -525,12 +525,12 @@
       "lon": -70.889349
     },
     {
-      "banniere": "Esso",
-      "adresse": "2615 boul. du Royaume, Saguenay",
+      "banniere": "Nutrinor Énergies",
+      "adresse": "1360 boul. Saint-Paul, Saguenay",
       "ville": "Jonquiere",
       "prix": 135.9,
-      "lat": 48.404137,
-      "lon": -71.166787
+      "lat": 48.407448,
+      "lon": -71.094182
     },
     {
       "banniere": "Canadian Tire",
