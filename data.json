@@ -1,7 +1,7 @@
 {
-  "mise_a_jour": "26/12/2026 23:12",
-  "derniere_verification": "26/12/2026 23:12:49",
-  "fichier_source": "stations-20261226231000.xlsx",
+  "mise_a_jour": "26/12/2026 23:56",
+  "derniere_verification": "26/12/2026 23:56:18",
+  "fichier_source": "stations-20261226235500.xlsx",
   "total": 76,
   "stations": [
     {
@@ -549,14 +549,6 @@
       "lon": -71.231414
     },
     {
-      "banniere": "Petro-Canada",
-      "adresse": "4391 rte Saint-Léonard, Saguenay",
-      "ville": "Saguenay",
-      "prix": 135.4,
-      "lat": 48.470796,
-      "lon": -71.277321
-    },
-    {
       "banniere": "Énergie Express BD",
       "adresse": "3421 rte Saint-Léonard, Saguenay",
       "ville": "Saguenay",
@@ -579,6 +571,14 @@
       "prix": 135.9,
       "lat": 48.337232,
       "lon": -70.888533
+    },
+    {
+      "banniere": "Petro-Canada",
+      "adresse": "4391 rte Saint-Léonard, Saguenay",
+      "ville": "Saguenay",
+      "prix": 136.9,
+      "lat": 48.470796,
+      "lon": -71.277321
     },
     {
       "banniere": "Crevier",
